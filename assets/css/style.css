@@ -1122,3 +1122,12 @@ footer .bas .signature{margin-left:auto}
 .tete-reseaux{grid-template-columns:minmax(0,1fr) 360px}
 @media (max-width:900px){ .tete-reseaux{grid-template-columns:1fr} }
 @media (max-width:700px){ .contact.bloc:has(+ .reseaux-suivre){padding-bottom:10px} .tete-reseaux{padding-top:34px} }
+/* Réseaux sociaux sur la page Contact, juste avant « Demander un devis » */
+.reseaux-suivre.sur-contact{background:linear-gradient(var(--brume) 0px, var(--nuit) 220px, var(--nuit) 100%); padding:200px 0 10px}
+.reseaux-suivre.sur-contact .tete-reseaux{border-top:0; padding-top:0}
+.reseaux-suivre.sur-contact + .contact.contact-page{background:var(--nuit) !important; padding-top:90px}
+@media (max-width:700px){
+  .reseaux-suivre.sur-contact{background:linear-gradient(var(--brume) 0px, var(--nuit) 110px, var(--nuit) 100%); padding:110px 0 0}
+  .reseaux-suivre.sur-contact + .contact.contact-page{padding-top:56px}
+}
+.reseaux-suivre.sur-contact + .contact.contact-page .arc{display:none}
