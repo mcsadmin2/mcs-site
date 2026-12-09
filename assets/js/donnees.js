@@ -29,7 +29,7 @@ window.MCS = {
     lienCarte: "https://maps.app.goo.gl/9xv2peq69aTkGke18",   // lien du bouton « Itinéraire »
     horaires: "Lundi au vendredi : 8 h – 18 h\nSamedi : 8 h – 14 h 30",
     delaiReponse: "48 h",
-    facebook: "",                      // liens complets, laisser vide si aucun
+    facebook: "https://www.facebook.com/profile.php?id=61597012168229",                      // liens complets, laisser vide si aucun
     instagram: "",
     linkedin: "",
     tiktok: "https://www.tiktok.com/@mcs7185",
